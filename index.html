@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Interactive Pokédex — Functions & Events</title>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header class="hero">
+			<div class="hero-inner">
+				<h1>Interactive Pokédex</h1>
+				<p class="lead">Click a Pokémon to view details. Filter by type and explore.</p>
+
+				<div class="filters" id="filters">
+					<!-- filter buttons rendered by JS -->
+				</div>
+			</div>
+		</header>
+
+			<main class="app">
+				<section class="panel list-panel">
+				<div class="toolbar">
+					<input id="search" placeholder="Search Pokémon by name..." />
+					<select id="sort" class="pill">
+						<option value="id">Sort: ID</option>
+						<option value="name">Sort: Name</option>
+					</select>
+					<button id="resetBtn" class="pill">Reset</button>
+					<span id="count" class="pill" style="margin-left:auto;background:transparent;border:0;color:inherit;font-weight:700">0 results</span>
+				</div>
+				<div id="pokeList" class="grid"></div>
+					</section>
+
+					<!-- Pokedex console style detail panel -->
+					<section class="pokedex-panel" id="pokedex">
+						<div class="pokedex-shell">
+							<div class="pokedex-top">
+											<div class="speaker"></div>
+											<div>
+												<button id="backBtn" class="small-pill">Back</button>
+											</div>
+								<div class="lights">
+									<span class="light"></span>
+									<span class="light"></span>
+									<span class="light"></span>
+								</div>
+							</div>
+
+							<div class="pokedex-screen">
+								<div class="screen-left">
+									<div class="art-large" id="detailImage"></div>
+								</div>
+								<div class="screen-right">
+									<div class="header-row">
+										<h1 id="detailName">Select a Pokémon</h1>
+										<div id="detailTypes" class="types"></div>
+									</div>
+									<p id="detailDesc" class="desc">Click any Pokémon card to see its details here.</p>
+									<div class="abilities"><strong>Abilities:</strong> <span id="detailAbilities">—</span></div>
+									<div class="stats" id="detailStats"></div>
+									<div class="detail-actions">
+										<button id="typeBtn" class="pill">Type Effectiveness</button>
+										<button id="copyBtn" class="pill">Copy Name</button>
+									</div>
+									<div id="typeEffect" class="type-effect" aria-hidden="true"></div>
+								</div>
+							</div>
+
+							<div class="pokedex-bottom">
+								<div class="controls-row">
+									<button id="prevBtn" class="small-pill">Prev</button>
+									<button id="nextBtn" class="small-pill">Next</button>
+								</div>
+							</div>
+						</div>
+					</section>
+
+
+		</main>
+
+		<footer class="site-foot">Built with functions & events</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
